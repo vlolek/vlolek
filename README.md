@@ -1,19 +1,42 @@
-# Hi, I'm Vlad 👋
+# 👋 Hi, I'm Vlad (vlolek)
 
-## 🚀 About Me
-- 🇮🇹 Based in Italy
-- 🎓 Studying Economics
-- 💻 Learning Python seriously
-- 🔥 Goal: Become a strong backend developer
+### 💻 Junior Python Developer in Progress  
+🇮🇹 Based in Italy | 📚 Studying Economics | 🔍 Learning Python & Backend Development
 
-## 🧠 Currently Learning
-- Python
-- Git & GitHub
-- Problem Solving
-- SQL (soon)
+---
 
-## 📂 My Projects
-You can find my learning projects in my repositories below.
+## 🚀 Skills (In Progress)
 
-## 🎯 Long-Term Goal
-To become a professional Python developer and build real-world applications.
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+---
+
+## 🔭 What I'm Learning
+
+- 🐍 Python Fundamentals  
+- 🧠 Algorithms & Problem Solving  
+- 🗂 File Handling & OOP  
+- 📦 Building Real Mini Projects  
+- 📊 SQL (Soon)
+
+---
+
+## 📂 Projects
+
+Here are some of my repositories you can explore 👇
+
+- **python-mega-course** – course exercises and projects  
+- **esercizi** – Python practice exercises  
+- **Produzione-Taralli** – Python project  
+- **blog** – (template / learning project)
+
+---
+
+## 📫 Contact
+
+- Telegram: @your_tg_username  
+- Email: your_email@example.com
+
+Thanks for visiting my GitHub! 😊
