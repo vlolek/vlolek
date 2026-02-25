@@ -36,7 +36,6 @@ Here are some of my repositories you can explore 👇
 
 ## 📫 Contact
 
-- Telegram: @your_tg_username  
-- Email: your_email@example.com
-
+- Telegram: @Vlad Clayton
+- Email: benztrak.narezka.0@gmail.com
 Thanks for visiting my GitHub! 😊
